@@ -8,7 +8,7 @@ O código segue o mesmo padrão de arquitetura do sistema real. O seu trabalho �
 planejar e entregar uma funcionalidade nova de ponta a ponta — API, front e
 testes — e explicar o caminho que você seguiu.
 
-**Prazo:** 5 dias corridos a partir do recebimento.
+**Prazo:** 2 dias corridos a partir do recebimento.
 
 ---
 
